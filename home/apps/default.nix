@@ -7,6 +7,7 @@
     ./obs.nix
     ./prism-launcher.nix
     ./vscode.nix
+    ./xivlauncher
   ];
 
   programs = {

@@ -23,7 +23,7 @@
     kdePackages.okular
     telegram-desktop
     heroic
-    xivlauncher
+    # xivlauncher
     _1password-gui
     inkscape
     piper
