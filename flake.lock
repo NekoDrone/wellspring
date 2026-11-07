@@ -424,11 +424,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793803015,
-        "narHash": "sha256-4WxsnQTm1utxqoBrBRCcqGpHmWLykL7znxJoXzWLCzI=",
+        "lastModified": 1794028529,
+        "narHash": "sha256-3tmm0E/ZiqSsvd/UWoYt6OwYaBwntPHbFYvOaRsuAJQ=",
         "owner": "NekoDrone",
         "repo": "xiv-flake",
-        "rev": "d54df057a473705a961d29d4f95615edb07924b6",
+        "rev": "1882a8de1be8a8bf64fbe5ddce710996e4c51327",
         "type": "github"
       },
       "original": {
