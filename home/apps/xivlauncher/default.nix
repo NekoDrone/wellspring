@@ -7,10 +7,20 @@
 let
   shaders = import ./shaders.nix { inherit lib pkgs; };
   presetsFrom = import ./presets.nix { inherit lib; };
+
+  gposingwayDirs = lib.attrNames (
+    lib.filterAttrs (_: type: type == "directory") (
+      builtins.readDir "${shaders.gposingway.src}/${shaders.gposingway.shaderDir}"
+    )
+  );
+  base = builtins.filter (s: !(builtins.elem (s.installDir or "") gposingwayDirs)) shaders.base;
 in
 {
 
   imports = [ inputs.xiv-flake.homeManagerModules.default ];
+
+  nixpkgs.overlays = [ inputs.xiv-flake.overlays.default ];
+
   programs.xivlauncher = {
     enable = true;
     game = {
@@ -20,7 +30,7 @@ in
           shaders.gposingway
           shaders.ipsushade
         ]
-        ++ shaders.base;
+        ++ base;
 
         presets =
           presetsFrom {
@@ -36,7 +46,7 @@ in
 
         d3dcompiler = {
           enable = true;
-          hash = "sha256-RDK70aOQh08/ClA9RcxI00arw6jAITwon0thW/DuhPM=";
+          package = pkgs.xivlauncher-d3dcompiler-url;
         };
       };
     };
