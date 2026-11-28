@@ -1,5 +1,6 @@
 {
   imports = [
+    ./xivlauncher
     ./discord.nix
     ./ghostty.nix
     ./browser.nix
@@ -7,7 +8,7 @@
     ./obs.nix
     ./prism-launcher.nix
     ./vscode.nix
-    ./xivlauncher
+    ./zed.nix
   ];
 
   programs = {
