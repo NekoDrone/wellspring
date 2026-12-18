@@ -23,6 +23,8 @@
     kdePackages.okular
     telegram-desktop
     heroic
+    musescore
+
     # xivlauncher
     _1password-gui
     inkscape
